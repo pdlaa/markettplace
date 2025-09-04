@@ -1,0 +1,213 @@
+/* === Global === */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9fafb;
+  color: #111827;
+}
+
+.app {
+  padding: 1rem 2rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+/* === Product Grid === */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.img-container {
+  height: 180px;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.img-container img {
+  max-height: 140px;
+  object-fit: contain;
+}
+
+.info {
+  padding: 1rem;
+  flex: 1;
+}
+
+.info h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+  line-height: 1.3em;
+  max-height: 2.6em;
+  overflow: hidden;
+}
+
+.price {
+  color: #10b981;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: scale(1.05);
+}
+
+/* === Cart === */
+.cart {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 1rem;
+  height: fit-content;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0.7rem 0;
+}
+
+.cart-item .title {
+  font-size: 0.9rem;
+  flex: 1;
+  margin-right: 1rem;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.controls button {
+  padding: 0.3rem 0.6rem;
+}
+
+.controls .remove {
+  background: #ef4444;
+}
+
+.controls .remove:hover {
+  background: #dc2626;
+}
+
+.empty {
+  color: #6b7280;
+  font-style: italic;
+}
+
+.checkout {
+  width: 100%;
+  margin-top: 1rem;
+  background: #10b981;
+}
+
+.checkout:hover {
+  background: #059669;
+}
+
+.last {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+.app.dark {
+  background: #181818;
+  color: #f1f1f1;
+}
+
+.app.dark .layout {
+  background: #222;
+}
+
+.app.dark .card,
+.app.dark .cart {
+  background: #23272f;
+  color: #f1f1f1;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+}
+
+.app.dark .img-container {
+  background: #222;
+}
+
+.app.dark .info h3,
+.app.dark .cart-item .title {
+  color: #e5e7eb;
+}
+
+.app.dark .price {
+  color: #34d399;
+}
+
+.app.dark button {
+  background: #333;
+  color: #f1f1f1;
+  border: 1px solid #444;
+}
+
+.app.dark button:hover {
+  background: #444;
+}
+
+.app.dark .controls .remove {
+  background: #ef4444;
+  color: #fff;
+}
+
+.app.dark .controls .remove:hover {
+  background: #dc2626;
+}
+
+.app.dark .checkout {
+  background: #10b981;
+  color: #fff;
+}
+
+.app.dark .checkout:hover {
+  background: #059669;
+}
+
+.app.dark .last,
+.app.dark .empty {
+  color: #9ca3af;
+}
